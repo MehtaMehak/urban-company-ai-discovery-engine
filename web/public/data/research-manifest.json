@@ -1,0 +1,111 @@
+{
+  "backup_separate": true,
+  "credentials_withheld": true,
+  "feedback_ids_withheld": true,
+  "generated_at": "2026-11-30T16:39:28+00:00",
+  "generated_files": [
+    "research-manifest.json",
+    "research-source-registry.json",
+    "raw-feedback.json",
+    "google-play-ai-analysis.json",
+    "ai-analyzer.json",
+    "relevance-screening.json",
+    "relevance-screening-batch-2.json",
+    "golden-set.json",
+    "ai-evidence-log.json",
+    "customer-insights.json",
+    "opportunity-analysis.json",
+    "company-research.json",
+    "company-research-backup.json",
+    "n8n-workflows.json"
+  ],
+  "not_approved": true,
+  "not_verified_live_execution": true,
+  "private_evidence_withheld": true,
+  "raw_customer_comments_withheld": true,
+  "raw_source_urls_withheld": true,
+  "schema_version": "1.0.0",
+  "workbook_tab_count": 11,
+  "workbook_tab_summary": [
+    {
+      "name": "Raw Feedback",
+      "non_empty_records": 1180,
+      "physical_data_rows": 2163,
+      "safe_output_file": "raw-feedback.json"
+    },
+    {
+      "name": "Google Play AI Analysis",
+      "non_empty_records": 658,
+      "physical_data_rows": 658,
+      "safe_output_file": "google-play-ai-analysis.json"
+    },
+    {
+      "name": "AI Analyzer",
+      "non_empty_records": 76,
+      "physical_data_rows": 76,
+      "safe_output_file": "ai-analyzer.json"
+    },
+    {
+      "name": "Relevance Screening",
+      "non_empty_records": 5,
+      "physical_data_rows": 5,
+      "safe_output_file": "relevance-screening.json"
+    },
+    {
+      "name": "Relevance Screening - Batch 2",
+      "non_empty_records": 58,
+      "physical_data_rows": 58,
+      "safe_output_file": "relevance-screening-batch-2.json"
+    },
+    {
+      "name": "Golden dataset",
+      "non_empty_records": 20,
+      "physical_data_rows": 999,
+      "safe_output_file": "golden-set.json"
+    },
+    {
+      "name": "AI evidence log",
+      "non_empty_records": 12,
+      "physical_data_rows": 12,
+      "safe_output_file": "ai-evidence-log.json"
+    },
+    {
+      "name": "Customer Insights.",
+      "non_empty_records": 18,
+      "physical_data_rows": 18,
+      "safe_output_file": "customer-insights.json"
+    },
+    {
+      "name": "Opportunity analysis",
+      "non_empty_records": 6,
+      "physical_data_rows": 6,
+      "safe_output_file": "opportunity-analysis.json"
+    },
+    {
+      "name": "Company Research",
+      "non_empty_records": 109,
+      "physical_data_rows": 109,
+      "safe_output_file": "company-research.json"
+    },
+    {
+      "name": "Company Research Backup",
+      "non_empty_records": 26,
+      "physical_data_rows": 26,
+      "safe_output_file": "company-research-backup.json"
+    }
+  ],
+  "workbook_tabs": [
+    "Raw Feedback",
+    "Google Play AI Analysis",
+    "AI Analyzer",
+    "Relevance Screening",
+    "Relevance Screening - Batch 2",
+    "Golden dataset",
+    "AI evidence log",
+    "Customer Insights.",
+    "Opportunity analysis",
+    "Company Research",
+    "Company Research Backup"
+  ],
+  "workflow_export_count": 5
+}

@@ -1,0 +1,157 @@
+{
+  "credentials_withheld": true,
+  "generated_at": "2026-11-30T16:39:28+00:00",
+  "live_execution_verified": false,
+  "not_connected_to_website": true,
+  "not_human_approved": true,
+  "not_proof_of_live_execution": true,
+  "private_evidence_withheld": true,
+  "published_status": "not_verified",
+  "raw_customer_comments_withheld": true,
+  "raw_source_urls_withheld": true,
+  "schema_version": "1.0.0",
+  "workflow_count": 5,
+  "workflows": [
+    {
+      "active_in_export": true,
+      "architecture": {
+        "inputs": "local file read + Google Sheets node + Extract from File",
+        "outputs": "Google Sheets node; target not verified",
+        "processing": "Code + duplicate removal + Limit + LangChain-style AI + Groq Chat Model + Structured Output Parser",
+        "triggers": "manual trigger + schedule trigger"
+      },
+      "disabled_node_count": 0,
+      "known_limitations": [
+        "Exported workflow configuration only; live execution is not verified.",
+        "Published status is not present; not proof of live output or approval.",
+        "Credential values, private source URLs, sheet identifiers, webhook identifiers, and pinned sample data are withheld.",
+        "Output schemas are workflow configuration; not human-approved or verified against live sheets.",
+        "Schedule trigger and exported active flag are not proof of current live execution.",
+        "Local input file path in export is not verified; source CSV is not present in workspace.",
+        "Prompt mentions Mixed sentiment but structured schema omits Mixed; schema mismatch.",
+        "Limit node caps analysis batch; not a claim of full-corpus live analysis."
+      ],
+      "live_execution_verified": false,
+      "node_count": 13,
+      "not_connected_to_website": true,
+      "not_human_approved": true,
+      "not_proof_of_live_execution": true,
+      "published_status": "not_verified",
+      "purpose": "Intended purpose inferred only from exported node names/types; not verified live behaviour. Manual trigger node present. Schedule trigger node present; schedule not verified live. Local file reading node present; source file not verified. Extract from File node present. Duplicate removal/filtering node present. Limit node present; not full-corpus proof. Code node present. LangChain-style AI node present. Groq Chat Model node present; model/provider not re-verified. Structured Output Parser node present. Google Sheets node present; output target not verified.",
+      "workflow_name": "Urban Company – Google Play Review Analysis"
+    },
+    {
+      "active_in_export": false,
+      "architecture": {
+        "inputs": "Google Sheets node",
+        "outputs": "Google Sheets node; target not verified",
+        "processing": "Filter + Limit + split/batch + Wait + LangChain-style AI + Groq Chat Model + Structured Output Parser",
+        "triggers": "manual trigger"
+      },
+      "disabled_node_count": 0,
+      "known_limitations": [
+        "Exported workflow configuration only; live execution is not verified.",
+        "Published status is not present; not proof of live output or approval.",
+        "Credential values, private source URLs, sheet identifiers, webhook identifiers, and pinned sample data are withheld.",
+        "Output schemas are workflow configuration; not human-approved or verified against live sheets.",
+        "Exported active=false.",
+        "Prompt says YouTube but filter is Source=Reddit; mismatch.",
+        "Limit and batching mean not all records are processed in one run.",
+        "Relevance output is not verified human review."
+      ],
+      "live_execution_verified": false,
+      "node_count": 11,
+      "not_connected_to_website": true,
+      "not_human_approved": true,
+      "not_proof_of_live_execution": true,
+      "published_status": "not_verified",
+      "purpose": "Intended purpose inferred only from exported node names/types; not verified live behaviour. Manual trigger node present. Split / batch node present. Filter node present. Limit node present; not full-corpus proof. Wait node present. LangChain-style AI node present. Groq Chat Model node present; model/provider not re-verified. Structured Output Parser node present. Google Sheets node present; output target not verified.",
+      "workflow_name": "Urban Company – Central AI Analyzer"
+    },
+    {
+      "active_in_export": false,
+      "architecture": {
+        "inputs": "HTTP Request + Google Sheets node",
+        "outputs": "Google Sheets node; target not verified + Edit Fields output + HTTP Request node; output not verified",
+        "processing": "Filter + Limit + split/batch + Wait + LangChain-style AI + Groq Chat Model + Structured Output Parser + Edit Fields",
+        "triggers": "manual trigger"
+      },
+      "disabled_node_count": 0,
+      "known_limitations": [
+        "Exported workflow configuration only; live execution is not verified.",
+        "Published status is not present; not proof of live output or approval.",
+        "Credential values, private source URLs, sheet identifiers, webhook identifiers, and pinned sample data are withheld.",
+        "Output schemas are workflow configuration; not human-approved or verified against live sheets.",
+        "Exported active=false.",
+        "API credential presence in private export is not verified live; key value withheld.",
+        "Video scope and collection dates are not verified.",
+        "Source field naming issue in export noted; not a verified live schema."
+      ],
+      "live_execution_verified": false,
+      "node_count": 17,
+      "not_connected_to_website": true,
+      "not_human_approved": true,
+      "not_proof_of_live_execution": true,
+      "published_status": "not_verified",
+      "purpose": "Intended purpose inferred only from exported node names/types; not verified live behaviour. Manual trigger node present. HTTP Request node present; no private URLs shown. Split / batch node present. Filter node present. Limit node present; not full-corpus proof. Wait node present. LangChain-style AI node present. Groq Chat Model node present; model/provider not re-verified. Structured Output Parser node present. Edit Fields node present. Google Sheets node present; output target not verified.",
+      "workflow_name": "Urban Company – YouTube Feedback Collector"
+    },
+    {
+      "active_in_export": false,
+      "architecture": {
+        "inputs": "HTTP Request + Google Sheets node + Extract from File + HTML extraction",
+        "outputs": "Google Sheets node; target not verified + HTTP Request node; output not verified",
+        "processing": "Code + Filter + duplicate removal + split/batch + Wait + LangChain-style AI + Groq Chat Model + Structured Output Parser",
+        "triggers": "schedule trigger"
+      },
+      "disabled_node_count": 1,
+      "known_limitations": [
+        "Exported workflow configuration only; live execution is not verified.",
+        "Published status is not present; not proof of live output or approval.",
+        "Credential values, private source URLs, sheet identifiers, webhook identifiers, and pinned sample data are withheld.",
+        "Output schemas are workflow configuration; not human-approved or verified against live sheets.",
+        "Exported active=false.",
+        "PDF Chunk Summary node is disabled; PDF chunk output not proven.",
+        "Original official documents are not present locally.",
+        "Hardcoded resume checkpoint; current resume state not verified.",
+        "Filter includes document types but extraction path is not verified."
+      ],
+      "live_execution_verified": false,
+      "node_count": 18,
+      "not_connected_to_website": true,
+      "not_human_approved": true,
+      "not_proof_of_live_execution": true,
+      "published_status": "not_verified",
+      "purpose": "Intended purpose inferred only from exported node names/types; not verified live behaviour. Schedule trigger node present; schedule not verified live. HTTP Request node present; no private URLs shown. Extract from File node present. HTML extraction node present. Split / batch node present. Filter node present. Duplicate removal/filtering node present. Wait node present. Code node present. LangChain-style AI node present. Groq Chat Model node present; model/provider not re-verified. Structured Output Parser node present. Google Sheets node present; output target not verified. PDF Chunk Summary node present; disabled status shown.",
+      "workflow_name": "Urban Company – Company Research Collector"
+    },
+    {
+      "active_in_export": false,
+      "architecture": {
+        "inputs": "local file read + Extract from File",
+        "outputs": "Convert to File; destination not verified + Edit Fields output",
+        "processing": "LangChain-style AI + Groq Chat Model + Structured Output Parser + Edit Fields",
+        "triggers": "manual trigger"
+      },
+      "disabled_node_count": 0,
+      "known_limitations": [
+        "Exported workflow configuration only; live execution is not verified.",
+        "Published status is not present; not proof of live output or approval.",
+        "Credential values, private source URLs, sheet identifiers, webhook identifiers, and pinned sample data are withheld.",
+        "Output schemas are workflow configuration; not human-approved or verified against live sheets.",
+        "Exported active=false.",
+        "Local input file path not verified.",
+        "Convert to File has no confirmed final output destination; no Google Sheets output.",
+        "Not connected to website data."
+      ],
+      "live_execution_verified": false,
+      "node_count": 8,
+      "not_connected_to_website": true,
+      "not_human_approved": true,
+      "not_proof_of_live_execution": true,
+      "published_status": "not_verified",
+      "purpose": "Intended purpose inferred only from exported node names/types; not verified live behaviour. Manual trigger node present. Local file reading node present; source file not verified. Extract from File node present. LangChain-style AI node present. Groq Chat Model node present; model/provider not re-verified. Structured Output Parser node present. Edit Fields node present. Convert to File node present; final output destination not verified.",
+      "workflow_name": "Urban company discovery engine"
+    }
+  ]
+}

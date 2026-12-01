@@ -1,0 +1,48 @@
+# Private source data, originals and generated private artifacts — never publish.
+private/
+
+# Raw source data
+google_play_reviews.csv
+*.csv
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.env
+
+# Research and sensitive files
+*.xlsx
+*.xls
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+credentials.json
+*service-account*.json
+
+# Build and temporary files
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.eslintcache
+.vite/
+coverage/
+logs/
+*.log
+*.swp
+*.swo
+*.tmp
+.DS_Store

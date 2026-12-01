@@ -1,0 +1,162 @@
+{
+  "generated_at": "2026-11-29T16:37:38+00:00",
+  "source": {
+    "size_bytes": 930177,
+    "format": "CSV (UTF-8 with BOM, comma-delimited)"
+  },
+  "scope": {
+    "source": "Google Play",
+    "app_id": "com.urbanclap.urbanclap",
+    "language": "en",
+    "country": "in",
+    "date_min": "2026-09-11",
+    "date_max": "2026-11-28",
+    "span_days": 79,
+    "collection_method": "google-play-scraper, newest-first, batch size 200, maximum 1,000 genuinely new reviews per scheduled run"
+  },
+  "quality": {
+    "row_count": 5015,
+    "column_count": 7,
+    "columns": [
+      "review_id",
+      "review_text",
+      "rating",
+      "date",
+      "app_version",
+      "source",
+      "helpful_votes"
+    ],
+    "unique_review_ids": 5015,
+    "duplicate_review_ids": 0,
+    "blank_review_ids": 0,
+    "blank_review_text": 0,
+    "blank_rating": 0,
+    "blank_date": 0,
+    "blank_app_version": 477,
+    "blank_source": 0,
+    "invalid_ratings": 0,
+    "invalid_dates": 0,
+    "extra_field_rows": 0,
+    "all_rows_have_expected_fields": true,
+    "status": "passed"
+  },
+  "ratings": {
+    "total": 5015,
+    "average": 3.4,
+    "distribution": [
+      {
+        "stars": 5,
+        "count": 2634,
+        "percentage": 52.52
+      },
+      {
+        "stars": 4,
+        "count": 323,
+        "percentage": 6.44
+      },
+      {
+        "stars": 3,
+        "count": 188,
+        "percentage": 3.75
+      },
+      {
+        "stars": 2,
+        "count": 166,
+        "percentage": 3.31
+      },
+      {
+        "stars": 1,
+        "count": 1704,
+        "percentage": 33.98
+      }
+    ],
+    "low_star_count": 1870,
+    "low_star_percentage": 37.29
+  },
+  "monthly_volume": [
+    {
+      "month": "2026-09",
+      "label": "Sep 2026",
+      "count": 1209
+    },
+    {
+      "month": "2026-10",
+      "label": "Oct 2026",
+      "count": 2299
+    },
+    {
+      "month": "2026-11",
+      "label": "Nov 2026",
+      "count": 1507
+    }
+  ],
+  "app_versions": {
+    "distinct_values": 77,
+    "named_versions": 76,
+    "unknown_count": 477,
+    "top": [
+      {
+        "version": "7.6.81",
+        "count": 559
+      },
+      {
+        "version": "7.6.88",
+        "count": 516
+      },
+      {
+        "version": "7.6.86",
+        "count": 419
+      },
+      {
+        "version": "7.6.77",
+        "count": 415
+      },
+      {
+        "version": "7.6.90",
+        "count": 372
+      },
+      {
+        "version": "7.6.91",
+        "count": 356
+      },
+      {
+        "version": "7.6.79",
+        "count": 325
+      },
+      {
+        "version": "7.6.84",
+        "count": 318
+      },
+      {
+        "version": "7.6.92",
+        "count": 298
+      }
+    ]
+  },
+  "helpful_votes": {
+    "total": 2700,
+    "reviews_with_votes": 449,
+    "percentage_with_votes": 8.95,
+    "max": 601
+  },
+  "text": {
+    "mean_length": 112.1,
+    "median_length": 42,
+    "min_length": 1,
+    "max_length": 500,
+    "reviews_under_20_chars": 1653
+  },
+  "sources": [
+    {
+      "source": "google_play",
+      "count": 5015
+    }
+  ],
+  "analysis_status": {
+    "ai_analysis": "in_progress",
+    "ai_analysed_reviews": null,
+    "golden_set_reviews": null,
+    "investigation_themes": null,
+    "note": "Raw and screened review metrics are available. AI needs, journey stages, Golden Set labels and opportunity themes are not yet available and are shown as pending."
+  }
+}

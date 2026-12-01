@@ -1,0 +1,34 @@
+{
+  "approval_status": "not_approved",
+  "confidence_distribution": {
+    "High": 51,
+    "Low": 1,
+    "Medium": 6
+  },
+  "dataset_name": "Relevance Screening - Batch 2",
+  "evidence_populated_count": 58,
+  "feedback_id_populated_count": 58,
+  "feedback_ids_withheld": true,
+  "generated_at": "2026-11-30T16:39:28+00:00",
+  "not_causal_finding": true,
+  "not_population_estimate": true,
+  "not_total_screened_corpus": true,
+  "not_verified_live_execution": true,
+  "not_verified_retention_or_churn": true,
+  "original_comment_populated_count": 58,
+  "private_evidence_withheld": true,
+  "raw_customer_comments_withheld": true,
+  "raw_source_urls_withheld": true,
+  "reason_populated_count": 58,
+  "record_count": 58,
+  "relevance_category_distribution": {
+    "Professional/partner discussion": 9,
+    "Recruitment or promotional content": 2,
+    "Relevant customer feedback": 21,
+    "Unclear — needs review": 10,
+    "Unrelated content": 16
+  },
+  "schema_version": "1.0.0",
+  "separate_from_other_relevance_tab": true,
+  "sheet_name": "Relevance Screening - Batch 2"
+}

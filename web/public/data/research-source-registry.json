@@ -1,0 +1,144 @@
+{
+  "backup_separate": true,
+  "credentials_withheld": true,
+  "generated_at": "2026-11-30T16:39:28+00:00",
+  "not_approved": true,
+  "not_verified_live_execution": true,
+  "raw_customer_comments_withheld": true,
+  "raw_source_urls_withheld": true,
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "approval_status": "not_approved",
+      "name": "Google Play primary corpus",
+      "notes": "Primary 5,015-record corpus; not combined with overlays.",
+      "origin": "generated sanitized JSON",
+      "raw_data_private": true,
+      "type": "Google Play",
+      "website_connected": true
+    },
+    {
+      "approval_status": "not_approved",
+      "name": "Raw Feedback",
+      "notes": "1,180 actual records; not merged with Google Play.",
+      "origin": "YouTube + Reddit",
+      "raw_data_private": true,
+      "type": "workbook tab",
+      "website_connected": false
+    },
+    {
+      "approval_status": "not_approved",
+      "name": "Google Play AI Analysis",
+      "notes": "658 records; 656 unique IDs; not additional Google Play reviews.",
+      "origin": "AI overlay",
+      "raw_data_private": true,
+      "type": "workbook tab",
+      "website_connected": false
+    },
+    {
+      "approval_status": "not_approved",
+      "name": "AI Analyzer",
+      "notes": "76 records; no verified retention/churn.",
+      "origin": "AI analysis",
+      "raw_data_private": true,
+      "type": "workbook tab",
+      "website_connected": false
+    },
+    {
+      "approval_status": "not_approved",
+      "name": "Relevance Screening",
+      "notes": "5 records; separate from Batch 2.",
+      "origin": "relevance screening",
+      "raw_data_private": true,
+      "type": "workbook tab",
+      "website_connected": false
+    },
+    {
+      "approval_status": "not_approved",
+      "name": "Relevance Screening - Batch 2",
+      "notes": "58 records; separate from Relevance Screening.",
+      "origin": "relevance screening",
+      "raw_data_private": true,
+      "type": "workbook tab",
+      "website_connected": false
+    },
+    {
+      "approval_status": "not_approved",
+      "name": "Golden dataset",
+      "notes": "20 actual records; local agreement results; not production accuracy.",
+      "origin": "human/AI evaluation",
+      "raw_data_private": true,
+      "type": "workbook tab",
+      "website_connected": false
+    },
+    {
+      "approval_status": "not_approved",
+      "name": "AI evidence log",
+      "notes": "12 rows; 11 metric/result rows; not causal.",
+      "origin": "evaluation log",
+      "raw_data_private": true,
+      "type": "workbook tab",
+      "website_connected": false
+    },
+    {
+      "approval_status": "not_approved",
+      "name": "Customer Insights.",
+      "notes": "18 records; raw evidence withheld.",
+      "origin": "customer insights",
+      "raw_data_private": true,
+      "type": "workbook tab",
+      "website_connected": false
+    },
+    {
+      "approval_status": "not_approved",
+      "name": "Opportunity analysis",
+      "notes": "6 records; incomplete; no verified four-theme approval.",
+      "origin": "opportunity analysis",
+      "raw_data_private": true,
+      "type": "workbook tab",
+      "website_connected": false
+    },
+    {
+      "approval_status": "not_approved",
+      "name": "Company Research",
+      "notes": "109 primary records; source URLs/evidence withheld; original documents not present.",
+      "origin": "official research extract",
+      "raw_data_private": true,
+      "type": "workbook tab",
+      "website_connected": false
+    },
+    {
+      "approval_status": "not_approved",
+      "name": "Company Research Backup",
+      "notes": "26 records; separate backup; not counted with primary.",
+      "origin": "backup",
+      "raw_data_private": true,
+      "type": "workbook tab",
+      "website_connected": false
+    },
+    {
+      "approval_status": "not_approved",
+      "name": "n8n workflow exports",
+      "notes": "5 exports; configuration only; not live execution.",
+      "origin": "n8n workflow exports (not published)",
+      "raw_data_private": true,
+      "type": "n8n JSON",
+      "website_connected": false
+    }
+  ],
+  "workbook_tab_count": 11,
+  "workbook_tabs": [
+    "Raw Feedback",
+    "Google Play AI Analysis",
+    "AI Analyzer",
+    "Relevance Screening",
+    "Relevance Screening - Batch 2",
+    "Golden dataset",
+    "AI evidence log",
+    "Customer Insights.",
+    "Opportunity analysis",
+    "Company Research",
+    "Company Research Backup"
+  ],
+  "workflow_export_count": 5
+}

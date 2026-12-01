@@ -1,0 +1,61 @@
+{
+  "alternative_used_populated_count": 76,
+  "approval_status": "not_approved",
+  "confidence_distribution": {
+    "High": 22,
+    "Low": 45,
+    "Medium": 9
+  },
+  "customer_need_populated_count": 76,
+  "dataset_name": "AI Analyzer",
+  "evidence_populated_count": 76,
+  "experience_distribution": {
+    "Mixed": 5,
+    "Negative": 32,
+    "Not mentioned": 38,
+    "Positive": 1
+  },
+  "feedback_id_populated_count": 76,
+  "feedback_ids_withheld": true,
+  "generated_at": "2026-11-30T16:39:28+00:00",
+  "journey_stage_distribution": {
+    "Evaluation": 1,
+    "Inquiry": 3,
+    "Installation": 1,
+    "Not mentioned": 28,
+    "Post-Service": 1,
+    "Post-Service (after repair completion)": 1,
+    "Post-Service Support": 1,
+    "Post-purchase service / issue resolution": 1,
+    "Post-service": 7,
+    "Post-service / evaluation": 1,
+    "Post-service evaluation": 1,
+    "Post-service support / Issue resolution": 1,
+    "Pre-service": 14,
+    "Pre-service (inquiry)": 1,
+    "Search/Discovery": 2,
+    "Service Delivery": 10,
+    "Service Delivery (booking and technician visit)": 1,
+    "Service Delivery / Post‑Service Support": 1
+  },
+  "not_approved_analysis": true,
+  "not_causal_finding": true,
+  "not_population_estimate": true,
+  "not_verified_live_execution": true,
+  "not_verified_retention_or_churn": true,
+  "note": "Repeat-behaviour labels are workbook AI fields; not verified retention, churn, repeat booking, or causal findings.",
+  "private_evidence_withheld": true,
+  "raw_customer_comments_withheld": true,
+  "raw_source_urls_withheld": true,
+  "reason_for_not_returning_populated_count": 76,
+  "reason_for_returning_populated_count": 76,
+  "record_count": 76,
+  "repeat_behaviour_distribution": {
+    "No intention to return": 5,
+    "Not mentioned": 71
+  },
+  "repeat_behaviour_not_verified_retention_churn": true,
+  "schema_version": "1.0.0",
+  "sheet_name": "AI Analyzer",
+  "unmet_need_populated_count": 76
+}

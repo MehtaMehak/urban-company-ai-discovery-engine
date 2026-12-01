@@ -1,0 +1,46 @@
+{
+  "approval_status": "not_approved",
+  "backup": true,
+  "business_metric_populated_count": 26,
+  "business_metric_withheld": true,
+  "chunk_index_populated_count": 0,
+  "confidence_distribution": {
+    "High": 25,
+    "Medium": 1
+  },
+  "counted_with_primary": false,
+  "dataset_name": "Company Research Backup",
+  "document_title_populated_count": 26,
+  "evidence_populated_count": 26,
+  "feedback_ids_withheld": true,
+  "generated_at": "2026-11-30T16:39:28+00:00",
+  "key_finding_populated_count": 26,
+  "key_finding_withheld": true,
+  "not_causal_finding": true,
+  "not_population_estimate": true,
+  "not_verified_live_execution": true,
+  "not_verified_retention_or_churn": true,
+  "note": "Backup sheet; kept separate; not counted with primary Company Research.",
+  "original_documents_not_present": true,
+  "private_evidence_withheld": true,
+  "product_implication_populated_count": 26,
+  "product_implication_withheld": true,
+  "publication_date_distribution": {
+    "46295.0": 2,
+    "46311.0": 4,
+    "Not mentioned": 20
+  },
+  "raw_customer_comments_withheld": true,
+  "raw_source_urls_withheld": true,
+  "record_count": 26,
+  "record_id_populated_count": 0,
+  "schema_version": "1.0.0",
+  "sheet_name": "Company Research Backup",
+  "source_approval_status": "not_verified",
+  "source_distribution": {
+    "Official Investor Relations": 25,
+    "Urban Company Shareholders' Letter & Report FY27 Q2": 1
+  },
+  "source_id_populated_count": 26,
+  "source_url_populated_count": 26
+}

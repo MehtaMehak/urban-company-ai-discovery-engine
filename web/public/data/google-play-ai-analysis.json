@@ -1,0 +1,56 @@
+{
+  "ai_summary_withheld": true,
+  "app_version_blank_count": 0,
+  "app_version_populated_count": 658,
+  "approval_status": "not_approved",
+  "dataset_name": "Google Play AI Analysis",
+  "duplicate_id_occurrences": 2,
+  "feedback_ids_withheld": true,
+  "generated_at": "2026-11-30T16:39:28+00:00",
+  "helpful_votes_total": 75,
+  "not_additional_google_play_reviews": true,
+  "not_approved_analysis": true,
+  "not_causal_finding": true,
+  "not_found_in_public_google_play_corpus": 67,
+  "not_population_estimate": true,
+  "not_verified_live_execution": true,
+  "not_verified_retention_or_churn": true,
+  "overlap_with_public_google_play_corpus": 589,
+  "overlay_on_existing_reviews": true,
+  "private_evidence_withheld": true,
+  "public_google_play_corpus_count": 5015,
+  "rating_distribution": {
+    "1.0": 215,
+    "2.0": 15,
+    "3.0": 21,
+    "4.0": 45,
+    "5.0": 362
+  },
+  "raw_customer_comments_withheld": true,
+  "raw_source_urls_withheld": true,
+  "record_count": 658,
+  "review_id_withheld": true,
+  "review_text_withheld": true,
+  "schema_version": "1.0.0",
+  "sentiment_distribution": {
+    "Negative": 261,
+    "Neutral": 23,
+    "Positive": 374
+  },
+  "sheet_name": "Google Play AI Analysis",
+  "source_distribution": {
+    "google_play": 658
+  },
+  "topic_distribution": {
+    "App Issue": 31,
+    "Cancellation": 34,
+    "Customer Support": 31,
+    "Delay": 18,
+    "Other": 155,
+    "Pricing": 56,
+    "Professional Behaviour": 55,
+    "Refund": 13,
+    "Service Quality": 265
+  },
+  "unique_id_count": 656
+}

@@ -1,0 +1,57 @@
+{
+  "ai_analysis_status_distribution": {
+    "Completed": 19
+  },
+  "ai_analysis_status_populated_count": 19,
+  "approval_status": "not_approved",
+  "blank_trailing_rows": 983,
+  "dataset_name": "Raw Feedback",
+  "duplicate_field_populated_count": 0,
+  "feedback_id_populated_count": 1180,
+  "feedback_ids_withheld": true,
+  "generated_at": "2026-11-30T16:39:28+00:00",
+  "google_play_records_in_this_tab": 0,
+  "language_distribution": {
+    "English": 18
+  },
+  "non_empty_records": 1180,
+  "not_causal_finding": true,
+  "not_population_estimate": true,
+  "not_verified_live_execution": true,
+  "not_verified_retention_or_churn": true,
+  "original_text_populated_count": 1180,
+  "physical_data_rows": 2163,
+  "private_evidence_withheld": true,
+  "raw_customer_comments_withheld": true,
+  "raw_source_urls_withheld": true,
+  "record_count": 1180,
+  "relevance_distribution": {
+    "Professional/partner discussion": 8,
+    "Recruitment or promotional content": 4,
+    "Relevant customer feedback": 19,
+    "Unclear — needs review": 7,
+    "Unrelated content": 15
+  },
+  "relevance_populated_count": 53,
+  "schema_version": "1.0.0",
+  "separate_from_google_play_primary": true,
+  "service_category_distribution": {
+    "AC Repair": 2,
+    "Beauty / Hair Styling": 1,
+    "Beauty Services": 1,
+    "General / Customer Support": 1,
+    "Home Cleaning": 1,
+    "Laptop Repair": 1,
+    "RO / Water Purifier": 4,
+    "Service Booking / Customer Support": 1,
+    "Sofa Cleaning": 1,
+    "TV Repair": 2
+  },
+  "sheet_name": "Raw Feedback",
+  "source_breakdown": {
+    "Reddit": 17,
+    "YouTube": 1163
+  },
+  "source_breakdown_total": 1180,
+  "source_url_populated_count": 1180
+}

@@ -1,0 +1,23 @@
+/* Feedback Explorer page-specific Stage 5 styling; no global changes. */
+
+.feedback-provenance {
+  margin-top: 14px;
+}
+
+.feedback-provenance-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 0 18px;
+  margin-top: 12px;
+}
+
+.feedback-provenance-grid > div {
+  grid-template-columns: 1fr;
+  gap: 4px;
+}
+
+@media (max-width: 760px) {
+  .feedback-provenance-grid {
+    grid-template-columns: 1fr;
+  }
+}
